@@ -1,0 +1,94 @@
+/* Tunzo Sidebar Component Custom Styles */
+
+/* Sidebar fixed width on desktop (matching MainLayout) */
+@media (min-width: 992px) {
+  .sidebar-container {
+    width: 280px;
+    min-width: 280px;
+    max-width: 280px;
+    height: 100vh;
+  }
+}
+
+/* Sidebar Group Title Styling */
+.sidebar-group-title {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+/* Navigation Links Base Styling */
+.sidebar-nav-link {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  color: #adb5bd !important; /* text-secondary/muted gray */
+  background: transparent;
+  position: relative;
+}
+
+/* Nav Icons Styling */
+.sidebar-nav-link .nav-icon {
+  transition: transform 0.25s ease;
+  color: #6c757d;
+}
+
+/* Hover States with subtle scale/slide animations */
+.sidebar-nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-nav-link:hover .nav-label {
+  transform: translateX(4px);
+}
+
+.sidebar-nav-link:hover .nav-icon {
+  transform: scale(1.1);
+  color: #ffffff;
+}
+
+/* Text slide transition */
+.sidebar-nav-link .nav-label {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+/* Active Link Styling (Modern Active State with left indicator and glowing background) */
+.sidebar-nav-link.active-link {
+  color: #ffffff !important;
+  background-color: rgba(13, 110, 253, 0.15); /* Semi-transparent blue primary accent */
+  font-weight: 600;
+}
+
+.sidebar-nav-link.active-link .nav-icon {
+  color: #0d6efd !important; /* Bootstrap primary color */
+}
+
+/* Left Accent Indicator for Active Links */
+.sidebar-nav-link.active-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background-color: #0d6efd;
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.6);
+}
+
+/* Custom Scrollbar for sidebar content when items overflow */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}

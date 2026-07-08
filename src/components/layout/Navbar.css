@@ -1,0 +1,85 @@
+/* Tunzo Navbar Custom Styles */
+
+.navbar-custom {
+  height: 72px;
+  background-color: #000000 !important; /* Pure black base header */
+}
+
+/* Search Input flex growth configurations */
+.search-wrapper {
+  max-width: 480px; /* Constrain max-width on large screens for a balanced look */
+}
+
+.search-input-group {
+  border-radius: 50px;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease;
+}
+
+.search-input-group .input-group-text,
+.search-input-group .form-control {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background-color: #121212 !important; /* Dark overlay */
+}
+
+.search-input-group .input-group-text {
+  border-right: none !important;
+  padding-left: 1rem;
+}
+
+.search-input-group .form-control {
+  border-left: none !important;
+  padding-right: 1rem;
+  color: #ffffff;
+}
+
+.search-input-group .form-control::placeholder {
+  color: #6c757d;
+}
+
+/* Search bar focus outline glow */
+.search-input-group:focus-within {
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.5); /* Glowing outline on focus */
+}
+
+.search-input-group:focus-within .input-group-text,
+.search-input-group:focus-within .form-control {
+  border-color: #0d6efd !important;
+}
+
+/* User Profile Avatar Circle styling */
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease;
+}
+
+/* Interactive Utility Button Hover states */
+.theme-btn,
+.notification-btn {
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover,
+.notification-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  transform: scale(1.05);
+}
+
+.dropdown-toggle-custom:hover .avatar-circle {
+  transform: scale(1.05);
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.4);
+}
+
+/* Custom dark theme dropdown elements */
+.dropdown-menu-dark .dropdown-item {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu-dark .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}

@@ -1,0 +1,148 @@
+/* Tunzo AppButton Reusable Component Styles */
+
+/* Base button properties overrides */
+.btn-tunzo-primary,
+.btn-tunzo-secondary,
+.btn-tunzo-ghost,
+.btn-tunzo-danger,
+.btn-tunzo-icon {
+  font-weight: 500;
+  border-radius: 50px; /* Modern pill-shaped buttons */
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Reusable Sizing Rules */
+.btn-tunzo-sm {
+  font-size: 0.85rem;
+  padding: 0.4rem 1.2rem;
+}
+
+.btn-tunzo-md {
+  font-size: 0.95rem;
+  padding: 0.6rem 1.6rem;
+}
+
+.btn-tunzo-lg {
+  font-size: 1.05rem;
+  padding: 0.8rem 2rem;
+}
+
+/* --- Variant: Primary --- */
+.btn-tunzo-primary {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.btn-tunzo-primary:hover:not(:disabled) {
+  background-color: #0b5ed7;
+  transform: scale(1.03);
+}
+
+.btn-tunzo-primary:active:not(:disabled) {
+  background-color: #0a58ca;
+  transform: scale(0.98);
+}
+
+/* --- Variant: Secondary --- */
+.btn-tunzo-secondary {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #f8f9fa;
+}
+
+.btn-tunzo-secondary:hover:not(:disabled) {
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: scale(1.03);
+}
+
+.btn-tunzo-secondary:active:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(0.98);
+}
+
+/* --- Variant: Ghost --- */
+.btn-tunzo-ghost {
+  background-color: transparent;
+  color: #adb5bd;
+}
+
+.btn-tunzo-ghost:hover:not(:disabled) {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.btn-tunzo-ghost:active:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* --- Variant: Danger --- */
+.btn-tunzo-danger {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.btn-tunzo-danger:hover:not(:disabled) {
+  background-color: #bb2d3b;
+  transform: scale(1.03);
+}
+
+.btn-tunzo-danger:active:not(:disabled) {
+  background-color: #b02a37;
+  transform: scale(0.98);
+}
+
+/* --- Variant: Icon (Circle Only) --- */
+.btn-tunzo-icon {
+  background-color: transparent;
+  color: #adb5bd;
+  border-radius: 50% !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+}
+
+.btn-tunzo-icon.btn-tunzo-sm {
+  width: 32px;
+  height: 32px;
+}
+
+.btn-tunzo-icon.btn-tunzo-md {
+  width: 40px;
+  height: 40px;
+}
+
+.btn-tunzo-icon.btn-tunzo-lg {
+  width: 48px;
+  height: 48px;
+}
+
+.btn-tunzo-icon:hover:not(:disabled) {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+  transform: scale(1.05);
+}
+
+.btn-tunzo-icon:active:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.12);
+  transform: scale(0.95);
+}
+
+/* --- Special States: Disabled & Loading --- */
+.btn-tunzo-primary:disabled,
+.btn-tunzo-secondary:disabled,
+.btn-tunzo-ghost:disabled,
+.btn-tunzo-danger:disabled,
+.btn-tunzo-icon:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.btn-tunzo-loading {
+  cursor: wait;
+}

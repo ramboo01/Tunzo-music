@@ -1,0 +1,30 @@
+/* Custom Layout CSS - Tunzo Music Streaming App */
+
+@media (min-width: 992px) {
+  /* Set a fixed width for the sidebar on desktop (lg and above) */
+  .sidebar-container {
+    width: 280px;
+    min-width: 280px;
+    max-width: 280px;
+    height: 100%;
+  }
+}
+
+/* Custom premium scrollbar styling for the independent main scroll container */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(33, 37, 41, 0.5); /* Semi-transparent dark track */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2); /* Subtle white thumb */
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4); /* Brighter white thumb on hover */
+}
