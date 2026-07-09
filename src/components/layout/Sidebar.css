@@ -10,6 +10,14 @@
   }
 }
 
+/* Sidebar offcanvas styling on mobile/tablet viewports */
+@media (max-width: 991.98px) {
+  .sidebar-container {
+    width: 280px !important;
+    max-width: 80vw !important;
+  }
+}
+
 /* Sidebar Group Title Styling */
 .sidebar-group-title {
   font-size: 0.7rem;

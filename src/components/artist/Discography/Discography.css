@@ -1,0 +1,9 @@
+/* Discography Styles */
+
+.discography-section {
+  position: relative;
+}
+
+.discography-section .section-title {
+  letter-spacing: -0.5px;
+}

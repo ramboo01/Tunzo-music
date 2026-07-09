@@ -1,0 +1,24 @@
+/* Browse Page Styles */
+
+.browse-page-container {
+  min-height: 100vh;
+  padding-bottom: 120px !important; /* Space for the bottom PlayerBar */
+  animation: fadeIn 0.4s ease-out;
+}
+
+.genre-section h4 {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+/* Smooth fade-in animation for page transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

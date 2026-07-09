@@ -1,0 +1,30 @@
+/* EmptySearch Component Styles */
+
+.empty-search-card {
+  max-width: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.illustration-wrapper {
+  width: 96px;
+  height: 96px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+}
+
+.illustration-icon {
+  font-size: 2.5rem;
+}
+
+.illustration-glow {
+  width: 64px;
+  height: 64px;
+  background-color: var(--primary-color, #0d6efd);
+  filter: blur(24px);
+  opacity: 0.25;
+}
+
+.max-w-sm {
+  max-width: 280px;
+}

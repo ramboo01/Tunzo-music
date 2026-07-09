@@ -1,0 +1,61 @@
+/* Tunzo ArtistCard Custom Styles */
+
+/* Circular container boundaries for the artist profile image */
+.artist-image-container {
+  width: 120px;
+  height: 120px;
+  border: 2px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: border-color var(--transition-normal, 0.3s ease),
+              box-shadow var(--transition-normal, 0.3s ease);
+}
+
+.artist-image {
+  transition: transform var(--transition-normal, 0.3s ease);
+}
+
+/* Gradient hover overlay over the profile image */
+.artist-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(13, 110, 253, 0.2) 0%, rgba(13, 110, 253, 0) 80%);
+  opacity: 0;
+  transition: opacity var(--transition-fast, 0.2s ease);
+  pointer-events: none;
+}
+
+/* Card hover scaling rules */
+.artist-card:hover .artist-image {
+  transform: scale(1.08); /* Zoom profile image */
+}
+
+.artist-card:hover .artist-image-container {
+  border-color: var(--primary-color, #0d6efd);
+  box-shadow: 0 4px 25px rgba(13, 110, 253, 0.25);
+}
+
+.artist-card:hover .artist-image-overlay {
+  opacity: 1;
+}
+
+/* Badge highlights */
+.verified-badge {
+  color: #0d6efd !important;
+}
+
+/* Text styles */
+.artist-name {
+  font-size: 0.95rem;
+  max-width: 140px;
+}
+
+.artist-listeners {
+  font-size: 0.78rem;
+}
+
+.follow-btn {
+  font-weight: 600 !important;
+}

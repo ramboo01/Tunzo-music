@@ -79,7 +79,7 @@ export default function Sidebar() {
             <div key={groupIdx} className="mb-4">
               
               {/* Group Title Header */}
-              <h6 className="sidebar-group-title text-uppercase text-muted fw-bold mb-3 ps-2 tracking-widest">
+              <h6 className="sidebar-group-title text-uppercase text-secondary fw-bold mb-3 ps-2 tracking-widest">
                 {group.title}
               </h6>
               
@@ -92,7 +92,7 @@ export default function Sidebar() {
                       <NavLink 
                         to={item.path} 
                         className={({ isActive }) => 
-                          `nav-link sidebar-nav-link d-flex align-items-center px-3 py-2.5 rounded-3 text-muted ${
+                          `nav-link sidebar-nav-link d-flex align-items-center px-3 py-2.5 rounded-3 text-secondary ${
                             isActive ? 'active-link' : ''
                           }`
                         }
@@ -112,7 +112,7 @@ export default function Sidebar() {
         
         {/* Sidebar Footer details */}
         <div className="ps-2 mt-4">
-          <div className="text-muted small">v1.0.0</div>
+          <div className="text-secondary small">v1.0.0</div>
         </div>
         
       </div>

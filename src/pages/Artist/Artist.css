@@ -1,0 +1,22 @@
+/* Artist Details Page Styles */
+
+.artist-page-container {
+  color: var(--text-color);
+  background-color: transparent;
+  min-height: 100vh;
+}
+
+.artist-content-body {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

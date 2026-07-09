@@ -1,0 +1,19 @@
+/* Tunzo RecentlyPlayed Custom Styles */
+
+.recently-played-section {
+  position: relative;
+}
+
+.section-title {
+  font-family: var(--font-primary, system-ui);
+  letter-spacing: -0.02em;
+}
+
+.see-all-link {
+  transition: opacity var(--transition-fast, 0.2s ease);
+}
+
+.see-all-link:hover {
+  opacity: 0.8;
+  text-decoration: underline !important;
+}

@@ -1,0 +1,27 @@
+/* SearchTabs Component Styles */
+
+.search-tabs-container {
+  overflow-x: auto;
+  scrollbar-width: none; /* Hide scrollbar for Firefox */
+}
+
+.search-tabs-container::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for Chrome/Safari */
+}
+
+.search-tab-btn {
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  border-bottom: 2px solid transparent !important;
+}
+
+.search-tab-btn-active {
+  border-bottom: 2px solid var(--primary-color, #0d6efd) !important;
+}
+
+.hover-text-white:hover {
+  color: #ffffff !important;
+}

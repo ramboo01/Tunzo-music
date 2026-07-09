@@ -1,0 +1,94 @@
+/* Tunzo HeroBanner Custom Styles */
+
+.hero-banner-card {
+  /* Rich deep purple/blue gradient backdrop matching Tunzo design */
+  background: linear-gradient(135deg, rgba(88, 28, 135, 0.4) 0%, rgba(29, 78, 216, 0.25) 50%, rgba(15, 23, 42, 0.6) 100%) !important;
+  border: 1px solid rgba(168, 85, 247, 0.3) !important;
+}
+
+/* Glowing Neon Background Orbs (floating background assets) */
+.hero-glow-orb-1 {
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.35) 0%, rgba(139, 92, 246, 0.1) 50%, rgba(0, 0, 0, 0) 70%);
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatOrb1 10s ease-in-out infinite alternate;
+}
+
+.hero-glow-orb-2 {
+  position: absolute;
+  bottom: -30%;
+  left: 20%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, rgba(14, 165, 233, 0.05) 50%, rgba(0, 0, 0, 0) 70%);
+  filter: blur(30px);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatOrb2 8s ease-in-out infinite alternate;
+}
+
+/* Float Animations for glowing background blobs */
+@keyframes floatOrb1 {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(-30px, 20px) scale(1.1);
+  }
+}
+
+@keyframes floatOrb2 {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(20px, -20px) scale(1.05);
+  }
+}
+
+/* Badge Purple Styling */
+.badge-purple {
+  background-color: #6d28d9; /* Deep violet color */
+  color: #ffffff;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  box-shadow: 0 0 15px rgba(109, 40, 217, 0.5);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+}
+
+/* Text elements text-shadow additions for contrast */
+.hero-title {
+  font-family: var(--font-primary, system-ui);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive typography updates */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.4rem !important;
+  }
+  .hero-subtitle {
+    font-size: 1rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.8rem !important;
+  }
+  .hero-subtitle {
+    font-size: 0.85rem !important;
+    margin-bottom: 1rem !important;
+  }
+}

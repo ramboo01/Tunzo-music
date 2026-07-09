@@ -1,0 +1,9 @@
+/* PopularTracks Styles */
+
+.popular-tracks-section {
+  position: relative;
+}
+
+.popular-tracks-section .section-title {
+  letter-spacing: -0.5px;
+}

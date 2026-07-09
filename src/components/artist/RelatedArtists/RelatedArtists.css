@@ -1,0 +1,9 @@
+/* RelatedArtists Styles */
+
+.related-artists-section {
+  position: relative;
+}
+
+.related-artists-section .section-title {
+  letter-spacing: -0.5px;
+}

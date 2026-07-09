@@ -1,0 +1,22 @@
+/* Search Page Styles */
+
+.search-page-container {
+  min-height: 100vh;
+  padding-bottom: 120px !important; /* Spacing for the bottom music player bar */
+}
+
+/* Page fade-in transition */
+.animate-fade-in {
+  animation: fadeInSearch 0.35s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fadeInSearch {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

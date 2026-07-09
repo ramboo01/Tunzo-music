@@ -1,0 +1,56 @@
+/* Tunzo Reusable GlassCard Component Styles */
+
+/* Base GlassCard Styles */
+.glass-card {
+  transition: transform var(--transition-fast, 0.2s ease), 
+              box-shadow var(--transition-fast, 0.2s ease), 
+              background-color var(--transition-fast, 0.2s ease),
+              border-color var(--transition-fast, 0.2s ease);
+}
+
+/* Glassmorphism enabled style state */
+.glass-card-glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Glassmorphism disabled fallback style state (standard surface panel) */
+.glass-card-flat {
+  background-color: var(--surface-color, #1e1e1e);
+  border: 1px solid var(--border-color, #2f2f2f);
+}
+
+/* Clickable pointer rules */
+.glass-card-clickable {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hover Lift translation */
+.glass-card-hover:hover {
+  transform: translateY(-4px);
+}
+
+/* Glow highlight for glass hover state */
+.glass-card-glass.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(13, 110, 253, 0.4); /* Subtle blue tint */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3), 
+              0 0 16px rgba(13, 110, 253, 0.15) !important;
+}
+
+/* Glow highlight for flat card hover state */
+.glass-card-flat.glass-card-hover:hover {
+  background-color: var(--surface-light, #2a2a2a);
+  border-color: rgba(13, 110, 253, 0.4);
+  box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.4),
+              0 0 16px rgba(13, 110, 253, 0.1) !important;
+}
+
+/* Keyboard accessibility outline for clickable focus */
+.glass-card-clickable:focus-visible {
+  outline: 2px solid var(--primary-color, #0d6efd);
+  outline-offset: 2px;
+}

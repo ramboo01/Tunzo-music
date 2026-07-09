@@ -1,0 +1,179 @@
+/* Tunzo PlayerBar Component Styles */
+
+.player-bar {
+  height: 90px;
+  background-color: #0c0c0c !important;
+  border-top: 1px solid #1c1c1c !important;
+}
+
+.player-cover {
+  width: 56px;
+  height: 56px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.x-small {
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}
+
+/* Playback Control Buttons (Shuffle, Prev, Next, Repeat, etc.) */
+.player-control-btn {
+  background-color: transparent !important;
+  border: none !important;
+  color: var(--text-muted, #b3b3b3) !important;
+  padding: 0 !important;
+  width: 32px !important;
+  height: 32px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: color 0.2s ease, transform 0.2s ease !important;
+  box-shadow: none !important;
+  border-radius: 50% !important;
+}
+
+.player-control-btn:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  transform: scale(1.06) !important;
+}
+
+.player-control-btn:active {
+  transform: scale(0.94) !important;
+}
+
+/* Favorite/Like button styling */
+.player-like-btn {
+  background-color: transparent !important;
+  border: none !important;
+  color: var(--text-muted, #b3b3b3) !important;
+  transition: color 0.2s ease, transform 0.2s ease !important;
+  box-shadow: none !important;
+}
+
+.player-like-btn:hover {
+  color: #ffffff !important;
+  transform: scale(1.12) !important;
+  background-color: transparent !important;
+}
+
+.player-like-btn.active {
+  color: #dc3545 !important;
+}
+
+/* The Play button (Circular, 56x56, shadow, scale animation) */
+.player-play-btn {
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  border: none !important;
+  background-color: var(--primary-color, #0d6efd) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3) !important;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.player-play-btn:hover {
+  transform: scale(1.08) !important;
+  background-color: #1e7bf6 !important;
+  box-shadow: 0 4px 20px rgba(13, 110, 253, 0.5) !important;
+}
+
+.player-play-btn:active {
+  transform: scale(0.95) !important;
+}
+
+/* Ensure play/pause icon inside is sized and centered */
+.player-play-btn svg {
+  font-size: 1.75rem !important;
+  margin: 0 !important;
+}
+
+/* Custom slider / range input styling */
+.player-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin: 0 !important;
+  padding: 0 !important;
+  vertical-align: middle;
+  --slider-active-color: #ffffff;
+}
+
+.player-slider:hover {
+  --slider-active-color: var(--primary-color, #0d6efd);
+}
+
+/* Webkit browser thumb styling */
+.player-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffffff !important;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.player-slider:hover::-webkit-slider-thumb {
+  opacity: 1;
+}
+
+/* Firefox browser thumb styling */
+.player-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff !important;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.player-slider:hover::-moz-range-thumb {
+  opacity: 1;
+}
+
+.volume-slider {
+  width: 90px;
+}
+
+/* Desktop layouts */
+.player-left-col {
+  flex: 1 1 0%;
+  min-width: 180px;
+}
+
+.player-center-col {
+  flex: 2 1 0%;
+  max-width: 600px;
+  min-width: 300px;
+}
+
+.player-right-col {
+  flex: 1 1 0%;
+  min-width: 180px;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 767.98px) {
+  .player-left-col {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
